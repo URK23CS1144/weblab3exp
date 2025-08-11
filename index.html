@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="header-title">Fitness Tracker Dashboard</div>
+        <div class="header-search">
+            <input type="text" placeholder="Search...">
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="active"><span>🏠</span> Dashboard</li>
+                    <li><span>👟</span> Activity</li>
+                    <li><span>🍎</span> Nutrition</li>
+                    <li><span>💤</span> Sleep</li>
+                    <li><span>⚙️</span> Settings</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-dashboard">
+            <!-- Banner Image -->
+            <div class="banner"></div>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <h2>Welcome, Harsha!</h2>
+                <p>
+                    Here’s your fitness overview for today. Stay consistent and keep crushing your goals!
+                </p>
+            </section>
+
+            <!-- Dashboard Stats Grid -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background:#1bffff20; color:#2e3192;">👣</div>
+                    <div class="stat-label">Steps</div>
+                    <div class="stat-value">8,420</div>
+                    <div class="stat-progress"><div class="progress-bar" style="width: 84%; background:#1bffff;"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background:#ffb34720; color:#ff9800;">🔥</div>
+                    <div class="stat-label">Calories</div>
+                    <div class="stat-value">1,230 kcal</div>
+                    <div class="stat-progress"><div class="progress-bar" style="width: 62%; background:#ffb347;"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background:#e040fb20; color:#8e24aa;">❤️</div>
+                    <div class="stat-label">Heart Rate</div>
+                    <div class="stat-value">78 bpm</div>
+                    <div class="stat-progress"><div class="progress-bar" style="width: 55%; background:#e040fb;"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background:#4caf5020; color:#388e3c;">⏰</div>
+                    <div class="stat-label">Active Minutes</div>
+                    <div class="stat-value">42 min</div>
+                    <div class="stat-progress"><div class="progress-bar" style="width: 42%; background:#4caf50;"></div></div>
+                </div>
+            </section>
+
+            <!-- Image Gallery (Recent Activities) -->
+            <section class="gallery">
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80');">
+                    <div class="gallery-caption">Morning Walk</div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=400&q=80');">
+                    <div class="gallery-caption">HIIT Workout</div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1517960413843-0aee8e2d471c?auto=format&fit=crop&w=400&q=80');">
+                    <div class="gallery-caption">Cycling</div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80');">
+                    <div class="gallery-caption">Yoga</div>
+                </div>
+            </section>
+
+            <!-- Content Sections (Info Cards) -->
+            <section class="content-section">
+                <div class="content-block">
+                    <img class="content-image" src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Track Progress">
+                    <div class="content-text">
+                        <h3>Track Your Progress</h3>
+                        <p>Visualize your daily, weekly, and monthly activity trends. Set new goals and see your improvements over time with easy-to-read charts and stats.</p>
+                    </div>
+                </div>
+                <div class="content-block reverse">
+                    <img class="content-image" src="https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=400&q=80" alt="Personalized Goals">
+                    <div class="content-text">
+                        <h3>Personalized Goals</h3>
+                        <p>Customize your fitness targets for steps, calories, and workouts. Get reminders and motivational tips to help you stay on track every day.</p>
+                    </div>
+                </div>
+                <div class="content-block">
+                    <img class="content-image" src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Community Support">
+                    <div class="content-text">
+                        <h3>Community Support</h3>
+                        <p>Connect with friends, join challenges, and celebrate your achievements together. Stay inspired by sharing your journey and learning from others.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        &copy; 2025 Fitness Tracker Dashboard. All rights reserved.
+    </footer>
+</body>
+</html>
